@@ -1,9 +1,5 @@
 # 🌍 GoSarajevo
 
-<p align="center">
-  <img width="150" height="200" alt="GoSarajevo logo" src="https://github.com/user-attachments/assets/6b64000f-238b-4632-830b-6d11b3391ce0" />
-</p>
-
 **GoSarajevo** is an advanced, intelligent web application designed as a personalized travel companion and tourist concierge for the city of Sarajevo. The platform solves the problem of fragmented tourist information by combining automated data aggregation, dynamic mapping, and a custom scheduling engine to deliver an all-in-one travel ecosystem.
 
 ---
